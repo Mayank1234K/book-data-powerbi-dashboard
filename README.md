@@ -1,12 +1,12 @@
-# 📊 User Story 5: Visualize Scraped Book Data with Power BI
+#  User Story 5: Visualize Scraped Book Data with Power BI
 
-## 📌 Overview
+##  Overview
 This project implements data visualization for scraped book data using Microsoft Power BI.  
 The goal is to generate interactive dashboards to analyze book pricing, ratings, and stock availability trends.
 
 ---
 
-## 🎯 Objectives
+##  Objectives
 - Import and clean scraped CSV data
 - Convert all prices from GBP to USD
 - Create calculated columns and DAX measures
@@ -15,7 +15,7 @@ The goal is to generate interactive dashboards to analyze book pricing, ratings,
 
 ---
 
-## 📂 Dataset
+##  Dataset
 File Used:
 - `books_data.csv`
 
@@ -27,7 +27,7 @@ Columns:
 
 ---
 
-## 🛠 Data Cleaning & Transformation
+##  Data Cleaning & Transformation
 
 Performed in Power Query:
 
@@ -38,11 +38,11 @@ Performed in Power Query:
 - Handled null values
 - Converted all prices from GBP to USD  
   (Exchange Rate: 1 GBP = 1.32 USD)
-
----
+Project completed for User Story 5 submission.
 
 ## 🧮 Calculated Columns
 
 ### 1️⃣ Price_USD
 ```DAX
+
 Price_USD = books_data[Price] * 1.32
